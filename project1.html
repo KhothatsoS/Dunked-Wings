@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dunked Wings</title>
+    <style>
+        body{
+            background: linear-gradient(to top, #c79081 0%, #dfa579 100%);
+        }
+       h1{
+        text-align: center;
+        color:#522e24;
+       }
+
+       h2{
+        text-align: center;
+        color:#522e24;
+        border: 1px solid #522e24;
+        padding: 15px;
+        font-size: 22px;
+        border-radius: 5px;
+       }
+
+       img{
+        display:block;
+        margin: 0 auto;
+        max-width: 100%;
+        border-radius: 10px;
+       }
+       p{
+        line-height: 1.2;
+        font-size: 20px;
+        margin: 20px 0 10px;
+        color:#522e24;
+       }
+       a{
+        display: block;
+        margin: 10px;
+        text-decoration: none;
+        text-align: center;
+        padding: 20px;
+       }
+       hr{
+        border: 1px solid #522e24;
+       }
+       .recipe-button{
+        display: block;
+        margin: 0 auto;
+        background-color:#522e24;
+        color:#f9f3cf;
+        font-size: 18px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.4);
+       }
+       a:hover{
+        text-decoration: underline;
+        cursor: pointer;
+       }
+       .recipe-button:hover{
+        background-color:#f9f3cf;
+        color:#522e24;
+        cursor: pointer;
+        transition: all 200ms ease-in-out;
+       }
+       .container{
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background: #f9f3cf;
+        border: 1px solid #aa512f;
+        border-radius: 6px;
+       }
+
+       .author{
+        text-align: center;
+        font-size: 14px;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       }
+       .author-name{
+        font-weight: bold;
+       }
+    </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Dunked Wings</h1>
+    <h2>Have you had <em>dunked wings</em> before?</h2>
+    <hr>
+    <img src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/172/956/original/Dunked_Wings.jpg?1756405773" alt="Dunked wings" />
+    <hr>
+   <p>
+    <strong>Dunked wings</strong> are a dish where cooked, usually fried, chicken wings are coated in a thick, savory,
+    and often sticky sauce, giving them a "dunked" or soaked appearance and flavor.
+    <br>
+    The process involves coating the chicken wings in seasoned flour and then frying them to a crispy texture before tossing them in a cooked sauce. The sauce can vary widely but often includes ingredients like soy sauce, vinegar, honey, and various spices to create a flavorful, sticky, and sometimes sweet and spicy coating</p>
+
+   <a href="https://order.kfc.co.za/menu/wings/10-dunked-wings" target="_blank">Click here to buy 😋</a>
+
+   <button class="recipe-button">Click here to get the recipe 👩‍🍳</button>
+
+   <p class="author">Created by <span class="author-name">Khothatso Sibasa</span></p>
+  </div>
+  <script>
+    function getRecipe(){
+        let name = prompt("What is your name?");
+        let email= prompt("What is your email?");
+        if(name && email !== ""){
+            alert("Great " + name + "!, the recipe will be sent to you shortly. Enjoy! 😋");
+        } else{
+            alert("Please provide both your name and email to receive the recipe.");
+        }
+        
+    }
+
+    let button = document.querySelector(".recipe-button");
+    button.addEventListener("click", getRecipe);
+  </script>
+</body>
+</html>
